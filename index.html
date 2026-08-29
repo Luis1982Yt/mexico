@@ -178,6 +178,94 @@
     font-size: 0.88rem;
   }
   footer strong { color: var(--arena); }
+
+  /* NUEVAS PUBLICACIONES */
+  body {
+    background:
+      radial-gradient(circle at top left, rgba(0,104,71,0.10), transparent 34rem),
+      linear-gradient(180deg, #f8f5ee 0%, #eef3ef 100%);
+  }
+  .post {
+    border: 1px solid rgba(0,104,71,0.08);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+  .post:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 36px rgba(0,0,0,0.13);
+  }
+  .post-header.ocre { background: #9b5f08; }
+  .post-header.morado { background: #342249; }
+  .haiku-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+  }
+  .haiku-card {
+    background: var(--blanco);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #eadfcf;
+  }
+  .haiku-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+  }
+  .haiku-copy { padding: 1.2rem; }
+  .haiku-copy h3 {
+    color: var(--verde);
+    font-family: 'Fraunces', serif;
+    margin-bottom: 0.65rem;
+  }
+  .haiku {
+    white-space: pre-line;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    line-height: 1.7;
+    color: #3d3d3d;
+  }
+  .credit {
+    margin-top: 0.8rem;
+    color: #777;
+    font-size: 0.82rem;
+  }
+  .character {
+    display: grid;
+    grid-template-columns: minmax(210px, 0.85fr) minmax(0, 1.4fr);
+    gap: 1.6rem;
+    align-items: start;
+  }
+  .character img {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(29,17,44,0.24);
+  }
+  .character h3 {
+    font-family: 'Fraunces', serif;
+    color: #342249;
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+  .character-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1rem;
+  }
+  .character-facts span {
+    background: #eee7f5;
+    color: #51386d;
+    border-radius: 999px;
+    padding: 0.4rem 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+  @media (max-width: 640px) {
+    .haiku-grid, .character { grid-template-columns: 1fr; }
+    .post-body { padding: 1.35rem; }
+    .post-header { padding: 1.25rem 1.35rem 1rem; }
+  }
 </style>
 </head>
 <body>
@@ -196,18 +284,13 @@
       <div class="post-title">¡Hola! Somos el grupo México</div>
     </div>
     <div class="post-body">
-      <p>¡Bienvenidos a nuestro blog! Somos tres estudiantes de la <strong>Turma 471I</strong> y creamos este espacio para documentar las actividades realizadas durante las clases de Español a lo largo del semestre.</p>
+      <p>¡Bienvenidos a nuestro blog! Somos dos estudiantes de la <strong>Turma 471I</strong> y creamos este espacio para documentar las actividades realizadas durante las clases de Español a lo largo del semestre.</p>
       <p>El país que nos tocó investigar y presentar fue <strong>México</strong> — un país increíble, lleno de historia, cultura, gastronomía y lugares impresionantes. A lo largo del semestre desarrollamos una presentación sobre el tema y la compartimos con la clase.</p>
       <p>Conozcan un poco más sobre nosotros:</p>
       <div class="members">
         <div class="member">
           <div class="member-icon">👨‍🎓</div>
-          <h4>Gabriel Urbanski</h4>
-          <p>Turma 471I</p>
-        </div>
-        <div class="member">
-          <div class="member-icon">👨‍🎓</div>
-          <h4>João Pedro</h4>
+          <h4>João Pedro Dieter</h4>
           <p>Turma 471I</p>
         </div>
         <div class="member">
@@ -279,10 +362,69 @@
     </div>
   </article>
 
+  <!-- POST 4: FLICKR + HAIKUS -->
+  <article class="post">
+    <div class="post-header ocre">
+      <div class="post-meta">📷 Post 4 &nbsp;·&nbsp; Flickr y poesía</div>
+      <div class="post-title">Dos paisajes, dos haikus</div>
+    </div>
+    <div class="post-body">
+      <p>Observamos paisajes cotidianos y tratamos de capturar sus sensaciones en versos breves. Cada fotografía fue publicada en Flickr y acompañada por un haiku en español.</p>
+      <div class="haiku-grid">
+        <section class="haiku-card">
+          <img src="https://live.staticflickr.com/65535/55300853756_3d4b0606e5_b.jpg" alt="Paisaje visto a través de un vidrio empolvado">
+          <div class="haiku-copy">
+            <h3>Paisaje empolvado</h3>
+            <div class="haiku">Vidrio empolvado,
+árboles quietos afuera.
+La clase no acaba.</div>
+            <div class="credit">Foto y haiku: Luís Antônio</div>
+          </div>
+        </section>
+        <section class="haiku-card">
+          <img src="https://live.staticflickr.com/65535/55300862791_1e70fc6ded_b.jpg" alt="Ramas de un árbol bajo el cielo gris">
+          <div class="haiku-copy">
+            <h3>Árbol</h3>
+            <div class="haiku">Ramas se cruzan
+y el cielo gris tiembla.
+Duerme el viento.</div>
+            <div class="credit">Foto y haiku: João Pedro Dieter</div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </article>
+
+  <!-- POST 5: PERSONAJE DE RPG -->
+  <article class="post">
+    <div class="post-header morado">
+      <div class="post-meta">🎲 Post 5 &nbsp;·&nbsp; Personaje de RPG</div>
+      <div class="post-title">Liam Oddsworth: una apuesta contra el destino</div>
+    </div>
+    <div class="post-body">
+      <div class="character">
+        <img src="assets/liam-oddsworth.png" alt="Liam Oddsworth con su abrigo morado y una moneda dorada">
+        <div>
+          <h3>“Puedes apostar a que saldrá bien. Literalmente.”</h3>
+          <div class="character-facts">
+            <span>19 años</span>
+            <span>1,67 m</span>
+            <span>Mago del viento</span>
+            <span>Magia de la fortuna</span>
+          </div>
+          <p>Liam Oddsworth es un joven mago de cabello blanco, con el ojo izquierdo plateado y el derecho dorado. Lleva un largo abrigo morado, viejo y lleno de remiendos, y conserva una sonrisa incluso cuando todo parece salir mal.</p>
+          <p>Cuando tenía ocho años, perdió a sus padres en un incendio. Desde entonces creció solo, viajando entre ciudades y sobreviviendo con pequeños trabajos. A los catorce años conoció a un viejo apostador que le enseñó a jugar a las cartas y a los dados, pero también a observar a las personas y medir los riesgos.</p>
+          <p>Con el tiempo descubrió dos talentos mágicos. Puede manipular el viento de forma todavía inestable y posee una extraña afinidad con la fortuna: en los momentos decisivos, los acontecimientos improbables parecen inclinarse ligeramente a su favor. Sin embargo, la suerte siempre puede cobrar un precio.</p>
+          <p>Liam parece arrogante, impulsivo y despreocupado, pero sigue un código propio: nunca rompe su palabra y siempre honra una apuesta, tanto cuando gana como cuando pierde.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
 </div>
 
 <footer>
-  <p><strong>Gabriel Urbanski, João Pedro e Luís Antônio</strong> · Turma 471I · Español 2026</p>
+  <p><strong>João Pedro Dieter y Luís Antônio</strong> · Turma 471I · Español 2026</p>
 </footer>
 
 </body>
