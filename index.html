@@ -266,8 +266,70 @@
     font-size: 0.82rem;
     font-weight: 600;
   }
+  .hojas {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e5ddeb;
+  }
+  .hojas h3 {
+    font-family: 'Fraunces', serif;
+    color: #342249;
+    font-size: 1.4rem;
+    margin-bottom: 0.4rem;
+  }
+  .hojas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    margin-top: 1rem;
+  }
+  .hojas-grid figure { margin: 0; }
+  .hojas-grid img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(29,17,44,0.18);
+  }
+  .hojas-grid figcaption {
+    font-size: 0.85rem;
+    color: #6b5a7d;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .post-header.azul { background: #3f6a91; }
+  .genially-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 1.4rem 0 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    background: #f2e6d8;
+  }
+  .genially-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .quiz-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: 0.4rem;
+  }
+  .quiz-topics span {
+    background: #e3ecf4;
+    color: #2f5476;
+    border-radius: 999px;
+    padding: 0.4rem 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
   @media (max-width: 640px) {
-    .haiku-grid, .character { grid-template-columns: 1fr; }
+    .haiku-grid, .character, .hojas-grid { grid-template-columns: 1fr; }
     .post-body { padding: 1.35rem; }
     .post-header { padding: 1.25rem 1.35rem 1rem; }
   }
@@ -440,6 +502,41 @@ Duerme el viento.</div>
           <div class="credit">Personaje e ilustración: João Pedro Dieter</div>
         </div>
       </div>
+      <div class="hojas">
+        <h3>Nuestras hojas de personaje</h3>
+        <p>Cada uno completó su hoja de personaje con los atributos, el don, la historia y las notas de su personaje.</p>
+        <div class="hojas-grid">
+          <figure>
+            <a href="assets/hoja-liam.jpg" target="_blank"><img src="assets/hoja-liam.jpg" alt="Hoja de personaje de Liam Oddsworth" loading="lazy"></a>
+            <figcaption>Liam Oddsworth · Luís Antônio</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/hoja-sieg.jpg" target="_blank"><img src="assets/hoja-sieg.jpg" alt="Hoja de personaje de Sieg" loading="lazy"></a>
+            <figcaption>Sieg · João Pedro Dieter</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </article>
+  <!-- POST 6: QUIZ GENIALLY -->
+  <article class="post">
+    <div class="post-header azul">
+      <div class="post-meta">🧠 Post 6 &nbsp;·&nbsp; Juego de preguntas</div>
+      <div class="post-title">¿El o la? Nuestro quiz en Genially</div>
+    </div>
+    <div class="post-body">
+      <p>En grupo creamos un juego de preguntas en <strong>Genially</strong> sobre un contenido trabajado en clase: <strong>el género de los sustantivos en español</strong>. En español todos los sustantivos tienen género gramatical (masculino o femenino), incluso cuando no se refieren a seres vivos, y el artículo y los adjetivos deben concordar con ellos.</p>
+      <p>El quiz tiene siete preguntas sobre estos temas:</p>
+      <div class="quiz-topics">
+        <span>Terminaciones masculinas: -o, -or, -aje</span>
+        <span>Terminaciones femeninas: -a, -ción, -dad, -umbre</span>
+        <span>Heterogenéricos: el puente, la leche, la sangre</span>
+        <span>Excepciones: la mano, el problema</span>
+      </div>
+      <div class="genially-frame">
+        <iframe src="https://view.genially.com/6b09b287cc150f4995f74ef5" title="¿El o la? Desafío de género en español" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <p>¿No se ve el juego? <a href="https://view.genially.com/6b09b287cc150f4995f74ef5" target="_blank" rel="noopener">Ábrelo en Genially</a>.</p>
     </div>
   </article>
 
