@@ -328,6 +328,16 @@
     font-size: 0.82rem;
     font-weight: 600;
   }
+  .post-header.noche { background: #1b222b; }
+  .post-header.noche .post-meta { color: #d1a75e; }
+  .podcast-video {
+    width: 100%;
+    display: block;
+    margin: 1.4rem 0 1rem;
+    border-radius: 12px;
+    background: #111820;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  }
   @media (max-width: 640px) {
     .haiku-grid, .character, .hojas-grid { grid-template-columns: 1fr; }
     .post-body { padding: 1.35rem; }
@@ -537,6 +547,20 @@ Duerme el viento.</div>
         <iframe src="https://view.genially.com/6b09b287cc150f4995f74ef5" title="¿El o la? Desafío de género en español" allowfullscreen loading="lazy"></iframe>
       </div>
       <p>¿No se ve el juego? <a href="https://view.genially.com/6b09b287cc150f4995f74ef5" target="_blank" rel="noopener">Ábrelo en Genially</a>.</p>
+    </div>
+  </article>
+  <!-- POST 7: PODCAST -->
+  <article class="post">
+    <div class="post-header noche">
+      <div class="post-meta">🎙️ Post 7 &nbsp;·&nbsp; Podcast</div>
+      <div class="post-title">El tiempo y la memoria</div>
+    </div>
+    <div class="post-body">
+      <p>En grupo grabamos un <strong>podcast en español</strong> sobre <em>Cien años de soledad</em>, de Gabriel García Márquez. El tema que elegimos fue <strong>el tiempo y la memoria</strong>: cómo los acontecimientos se repiten a lo largo de las generaciones de la familia Buendía.</p>
+      <video class="podcast-video" controls preload="metadata" poster="assets/podcast-capa.jpg">
+        <source src="assets/podcast-espanol.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video. <a href="assets/podcast-espanol.mp4">Descárgalo aquí</a>.
+      </video>
     </div>
   </article>
 
